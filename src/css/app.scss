@@ -1,0 +1,140 @@
+// Global design tokens and shared utility classes for Glub.
+
+:root {
+  --glub-bg: #eef7ff;
+  --glub-surface: #ffffff;
+  --glub-surface-muted: #f4faff;
+  --glub-text: #0f2538;
+  --glub-text-soft: #54708a;
+  --glub-border: rgba(15, 37, 56, 0.1);
+  --glub-water-soft: rgba(10, 116, 196, 0.08);
+  --glub-water-soft-strong: rgba(10, 116, 196, 0.16);
+  --glub-success: #15803d;
+  --glub-success-soft: rgba(22, 163, 74, 0.12);
+  --glub-warning: #b45309;
+  --glub-warning-soft: rgba(217, 119, 6, 0.12);
+  --glub-header-bg: rgba(255, 255, 255, 0.86);
+  --glub-shadow: 0 18px 40px -26px rgba(9, 62, 105, 0.45);
+}
+
+body.body--dark {
+  // Lighter primary for text/icons on dark surfaces; filled `.bg-primary`
+  // elements below keep the deeper brand blue so white text stays legible.
+  --q-primary: #4da9ea;
+  --glub-bg: #081420;
+  --glub-surface: #102235;
+  --glub-surface-muted: #0c1b2c;
+  --glub-text: #eaf4fd;
+  --glub-text-soft: #9db4c9;
+  --glub-border: rgba(157, 180, 201, 0.16);
+  --glub-water-soft: rgba(56, 189, 248, 0.1);
+  --glub-water-soft-strong: rgba(56, 189, 248, 0.2);
+  --glub-success: #4ade80;
+  --glub-success-soft: rgba(74, 222, 128, 0.14);
+  --glub-warning: #fbbf24;
+  --glub-warning-soft: rgba(251, 191, 36, 0.14);
+  --glub-header-bg: rgba(10, 24, 38, 0.88);
+  --glub-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.65);
+}
+
+body.body--dark .bg-primary {
+  background: #0a74c4 !important;
+}
+
+body.body--light {
+  color: var(--glub-text);
+  background:
+    radial-gradient(circle at 12% 0%, #ffffff 0%, transparent 45%),
+    linear-gradient(180deg, #f2f9ff 0%, #e7f3ff 100%) fixed;
+}
+
+body.body--dark {
+  color: var(--glub-text);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
+    linear-gradient(180deg, #081420 0%, #0b1c2e 100%) fixed;
+}
+
+.q-layout {
+  background: transparent;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.q-page {
+  color: var(--glub-text);
+}
+
+.surface-card {
+  background: var(--glub-surface);
+  border: 1px solid var(--glub-border);
+  border-radius: 24px;
+  box-shadow: var(--glub-shadow);
+}
+
+.page-shell {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 14px 16px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  margin: 2px 0 0;
+  font-size: 0.86rem;
+  color: var(--glub-text-soft);
+}
+
+.soft-text {
+  color: var(--glub-text-soft);
+}
+
+.card-section {
+  padding: 18px;
+}
+
+@media (min-width: 600px) {
+  .card-section {
+    padding: 22px;
+  }
+}
+
+// Visually hidden text that stays available to screen readers.
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Keep Quasar focus rings clearly visible for keyboard users.
+:focus-visible {
+  outline-color: var(--q-primary);
+}
+
+// Quasar dialogs and notify cards should respect the rounded language of the app.
+.q-dialog .q-card {
+  border-radius: 20px;
+}
+
+.q-dialog__backdrop {
+  backdrop-filter: blur(2px);
+}

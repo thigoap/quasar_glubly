@@ -1,0 +1,64 @@
+{
+  "name": "glub",
+  "version": "0.1.0",
+  "description": "Glub — hydration reminder app (Quasar + Vue 3 + Pinia + Supabase)",
+  "productName": "Glub",
+  "author": "thigoap <appthigo@gmail.com>",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "prettier --write \"**/*.{js,ts,vue,css,scss,html,md,json}\" --ignore-path .gitignore && eslint --fix -c ./eslint.config.js \"./src*/**/*.{ts,js,cjs,mjs,vue}\"",
+    "lint:check": "prettier --check \"**/*.{js,ts,vue,css,scss,html,md,json}\" --ignore-path .gitignore && eslint -c ./eslint.config.js \"./src*/**/*.{ts,js,cjs,mjs,vue}\"",
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "typecheck": "vue-tsc --noEmit",
+    "postinstall": "quasar prepare --silent",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@quasar/extras": "^2.1.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "pinia": "^4.0.2",
+    "quasar": "^2.37.0",
+    "vue": "^3.5.22",
+    "vue-router": "^5.0.6"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@eslint/js": "^10.0.1",
+    "@quasar/app-vite": "^3.11.0",
+    "@types/node": "^22.19.11",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "@vue/eslint-config-typescript": "^14.7.0",
+    "autoprefixer": "^10.4.27",
+    "eslint": "^10.8.0",
+    "eslint-plugin-vue": "^10.8.0",
+    "fake-indexeddb": "^6.2.9",
+    "globals": "^17.4.0",
+    "postcss": "^8.5.8",
+    "prettier": "^3.8.1",
+    "typescript": "^6.0.0",
+    "vite-plugin-checker": "^0.14.5",
+    "vitest": "^5.1.2",
+    "vue-eslint-parser": "^10.4.0",
+    "vue-tsc": "^3.3.3"
+  },
+  "keywords": [
+    "glub",
+    "hydration",
+    "quasar",
+    "vue",
+    "pinia",
+    "supabase",
+    "pwa",
+    "capacitor"
+  ],
+  "engines": {
+    "node": ">= 26 || ^24 || ^22.12"
+  }
+}

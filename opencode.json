@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "quasar": {
+        "type": "local",
+        "command": ["npx", "-y", "@quasar/mcp"]
+      }
+    }
+  }
+}
