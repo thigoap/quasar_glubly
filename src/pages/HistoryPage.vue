@@ -53,9 +53,9 @@ const selectedGoalReached = computed(() =>
 
 <template>
   <q-page class="page-shell history-page">
-    <header class="page-head">
-      <h1 class="page-head__title">{{ t('history.title') }}</h1>
-    </header>
+    <!-- <header class="page-head">
+      <h3 class="page-head__title">{{ t('history.title') }}</h3>
+    </header> -->
 
     <section v-if="!hydration.hasAnyHistory" class="surface-card card-section history-empty">
       <span class="history-empty__icon" aria-hidden="true">
@@ -67,9 +67,9 @@ const selectedGoalReached = computed(() =>
 
     <template v-else>
       <section class="surface-card card-section weekly-card" aria-labelledby="history-week-heading">
-        <h2 id="history-week-heading" class="section-title weekly-card__title">
+        <p id="history-week-heading" class="section-title weekly-card__title">
           {{ t('history.week_title') }}
-        </h2>
+        </p>
         <WeeklyProgress
           :day-totals="hydration.dailyTotals"
           :goal-ml="preferences.dailyGoalMl"
@@ -82,9 +82,9 @@ const selectedGoalReached = computed(() =>
         class="surface-card card-section calendar-card"
         aria-labelledby="history-calendar-heading"
       >
-        <h2 id="history-calendar-heading" class="section-title calendar-card__title">
+        <p id="history-calendar-heading" class="section-title calendar-card__title">
           {{ t('history.calendar_title') }}
-        </h2>
+        </p>
         <HydrationCalendar
           v-model:selected-key="selectedKey"
           :totals="hydration.dailyTotals"
@@ -96,7 +96,7 @@ const selectedGoalReached = computed(() =>
       <section class="surface-card card-section day-card" aria-labelledby="history-day-heading">
         <div class="day-card__head">
           <div>
-            <h2 id="history-day-heading" class="day-card__title">{{ selectedDateLabel }}</h2>
+            <p id="history-day-heading" class="day-card__title">{{ selectedDateLabel }}</p>
             <p class="day-card__total">
               {{
                 t('history.selected_total', {

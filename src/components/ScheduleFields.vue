@@ -296,7 +296,7 @@ function removeFixedTime(time: string): void {
 }
 
 .schedule__toggle {
-  border-radius: 12px;
+  border-radius: 50px;
   overflow: hidden;
   width: 100%;
 }
@@ -339,7 +339,7 @@ function removeFixedTime(time: string): void {
 }
 
 .schedule__add-btn {
-  border-radius: 10px;
+  border-radius: 50px;
   min-height: 44px;
   flex-shrink: 0;
 }
@@ -361,7 +361,7 @@ function removeFixedTime(time: string): void {
   min-height: 44px;
   min-width: 0;
   padding: 4px 0;
-  border-radius: 12px;
+  border-radius: 50px;
   border: 1.5px solid var(--glubly-border);
   background: transparent;
   color: inherit;

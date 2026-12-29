@@ -56,7 +56,7 @@ function toggleTheme(): void {
           <WaterDropLogo :size="30" />
           <div class="app-header__brand-text">
             <span class="app-header__name">{{ t('app.name') }}</span>
-            <span class="app-header__tagline">{{ t('app.tagline') }}</span>
+            <!-- <span class="app-header__tagline">{{ t('app.tagline') }}</span> -->
           </div>
         </div>
 
@@ -117,8 +117,8 @@ function toggleTheme(): void {
 }
 
 .app-header__bar {
-  min-height: 60px;
-  padding: 6px 12px 6px 16px;
+  min-height: 52px;
+  padding: 0px 12px;
   gap: 8px;
 }
 
@@ -177,7 +177,7 @@ function toggleTheme(): void {
   width: 100%;
   max-width: 720px;
   margin: 0 auto;
-  padding: 6px 10px;
+  /* padding: 6px 10px; */
   gap: 4px;
 }
 
@@ -191,7 +191,7 @@ function toggleTheme(): void {
   min-height: 52px;
   padding: 4px 6px;
   border: none;
-  border-radius: 16px;
+  /* border-radius: 8px; */
   background: transparent;
   color: var(--glubly-text-soft);
   font: inherit;

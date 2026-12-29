@@ -95,7 +95,7 @@ onMounted(() => {
       class="surface-card card-section progress-card"
       aria-labelledby="home-progress-heading"
     >
-      <h2 id="home-progress-heading" class="sr-only">{{ t('home.progress_label') }}</h2>
+      <p id="home-progress-heading" class="sr-only">{{ t('home.progress_label') }}</p>
 
       <WaterProgress :total-ml="hydration.todayTotal" :goal-ml="hydration.dailyGoalMl" />
 
@@ -139,7 +139,7 @@ onMounted(() => {
 
     <section class="surface-card card-section add-card" aria-labelledby="home-add-heading">
       <div class="card-head">
-        <h2 id="home-add-heading" class="section-title">{{ t('home.quick_add_title') }}</h2>
+        <p id="home-add-heading" class="section-title">{{ t('home.quick_add_title') }}</p>
       </div>
 
       <QuickAddButtons @add="quickAdd" />
@@ -148,8 +148,7 @@ onMounted(() => {
         outline
         no-caps
         color="primary"
-        icon="add"
-        class="add-card__custom"
+        class="add-card__custom-btn"
         :label="t('home.custom_add')"
         @click="openCustomAdd"
       />
@@ -158,7 +157,7 @@ onMounted(() => {
     <section class="surface-card card-section entries-card" aria-labelledby="home-entries-heading">
       <div class="card-head">
         <div>
-          <h2 id="home-entries-heading" class="section-title">{{ t('home.entries_title') }}</h2>
+          <p id="home-entries-heading" class="section-title">{{ t('home.entries_title') }}</p>
           <p class="section-subtitle">{{ entriesCountLabel }}</p>
         </div>
       </div>
@@ -250,7 +249,7 @@ onMounted(() => {
   align-items: center;
   gap: 10px;
   padding: 10px 14px;
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--glubly-success-soft);
   color: var(--glubly-success);
 }
@@ -272,9 +271,10 @@ onMounted(() => {
 .stats__item {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 4px;
-  padding: 10px 8px;
-  border-radius: 16px;
+  padding: 8px;
+  border-radius: 8px;
   background: var(--glubly-surface-muted);
   border: 1px solid var(--glubly-border);
   text-align: center;
@@ -336,9 +336,10 @@ onMounted(() => {
   flex-direction: column;
 }
 
-.add-card__custom {
+.add-card__custom-btn {
+  min-width: 100%;
   margin-top: 12px;
-  border-radius: 14px;
+  border-radius: 50px;
   min-height: 46px;
   align-self: flex-start;
 }

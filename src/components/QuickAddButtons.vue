@@ -46,12 +46,12 @@ const emit = defineEmits<{
 
 .quick-add__btn {
   min-height: 64px;
-  border-radius: 18px;
+  border-radius: 50px;
   padding: 10px 6px;
   font-weight: 700;
   letter-spacing: 0.01em;
   background: linear-gradient(140deg, #1490e6 0%, #0a74c4 100%) !important;
-  box-shadow: 0 8px 18px -10px rgba(10, 116, 196, 0.75);
+  box-shadow: 0 8px 8px -10px rgba(10, 116, 196, 0.75);
   transition:
     transform 0.18s ease,
     box-shadow 0.18s ease;

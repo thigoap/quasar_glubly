@@ -63,7 +63,7 @@ const emit = defineEmits<{
   gap: 12px;
   min-height: 60px;
   padding: 6px 8px 6px 12px;
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--glubly-water-soft);
 }
 

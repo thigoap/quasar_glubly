@@ -228,9 +228,9 @@ function confirmSignOut(): void {
 
 <template>
   <q-page class="page-shell settings-page">
-    <header class="page-head">
-      <h1 class="page-head__title">{{ t('settings.title') }}</h1>
-    </header>
+    <!-- <header class="page-head">
+      <h3 class="page-head__title">{{ t('settings.title') }}</h3>
+    </header> -->
 
     <!-- Profile -->
     <section class="surface-card card-section settings-section" aria-labelledby="settings-profile">
@@ -238,7 +238,7 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="person" size="20px" />
         </span>
-        <h2 id="settings-profile" class="section-title">{{ t('settings.profile_section') }}</h2>
+        <h4 id="settings-profile" class="section-title">{{ t('settings.profile_section') }}</h4>
       </div>
 
       <q-input
@@ -272,7 +272,7 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="flag" size="20px" />
         </span>
-        <h2 id="settings-goal" class="section-title">{{ t('settings.goal_section') }}</h2>
+        <h4 id="settings-goal" class="section-title">{{ t('settings.goal_section') }}</h4>
       </div>
 
       <q-input
@@ -309,7 +309,7 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="palette" size="20px" />
         </span>
-        <h2 id="settings-theme" class="section-title">{{ t('settings.appearance_section') }}</h2>
+        <h4 id="settings-theme" class="section-title">{{ t('settings.appearance_section') }}</h4>
       </div>
 
       <span class="settings-label">{{ t('settings.theme_label') }}</span>
@@ -338,9 +338,9 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="notifications_active" size="20px" />
         </span>
-        <h2 id="settings-reminders" class="section-title">
+        <h4 id="settings-reminders" class="section-title">
           {{ t('settings.reminders_section') }}
-        </h2>
+        </h4>
       </div>
 
       <div class="reminder-toggle">
@@ -389,7 +389,7 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="cloud" size="20px" />
         </span>
-        <h2 id="settings-account" class="section-title">{{ t('settings.account_section') }}</h2>
+        <h4 id="settings-account" class="section-title">{{ t('settings.account_section') }}</h4>
       </div>
 
       <div v-if="!auth.isAuthenticated" class="account-guest">
@@ -468,7 +468,7 @@ function confirmSignOut(): void {
         <span class="settings-section__icon" aria-hidden="true">
           <q-icon name="info" size="20px" />
         </span>
-        <h2 id="settings-about" class="section-title">{{ t('settings.about_section') }}</h2>
+        <h4 id="settings-about" class="section-title">{{ t('settings.about_section') }}</h4>
       </div>
       <p class="settings-about">{{ t('settings.about_text') }}</p>
     </section>
@@ -527,8 +527,8 @@ function confirmSignOut(): void {
 }
 
 .settings-btn {
-  border-radius: 14px;
-  min-height: 46px;
+  border-radius: 50px;
+  min-height: 44px;
   font-weight: 700;
   align-self: flex-start;
   padding-inline: 18px;
@@ -564,7 +564,7 @@ function confirmSignOut(): void {
   gap: 4px;
   min-height: 62px;
   padding: 8px 4px;
-  border-radius: 16px;
+  border-radius: 8px;
   border: 1.5px solid var(--glubly-border);
   background: transparent;
   color: var(--glubly-text-soft);
@@ -595,7 +595,7 @@ function confirmSignOut(): void {
   justify-content: space-between;
   gap: 14px;
   padding: 12px 14px;
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--glubly-surface-muted);
   border: 1px solid var(--glubly-border);
 }
@@ -622,7 +622,7 @@ function confirmSignOut(): void {
   align-items: flex-start;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--glubly-water-soft);
   color: var(--glubly-text);
   font-size: 0.86rem;
