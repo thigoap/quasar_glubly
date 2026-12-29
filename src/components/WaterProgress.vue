@@ -39,7 +39,7 @@ const ariaValueText = computed(
     <svg class="water-progress__svg" viewBox="0 0 240 240" aria-hidden="true">
       <defs>
         <linearGradient
-          id="glub-ring-gradient"
+          id="glubly-ring-gradient"
           x1="18"
           y1="18"
           x2="222"
@@ -50,7 +50,7 @@ const ariaValueText = computed(
           <stop offset="1" stop-color="#0A74C4" />
         </linearGradient>
         <linearGradient
-          id="glub-water-gradient"
+          id="glubly-water-gradient"
           x1="120"
           y1="30"
           x2="120"
@@ -60,7 +60,7 @@ const ariaValueText = computed(
           <stop stop-color="#7DD3FC" stop-opacity="0.55" />
           <stop offset="1" stop-color="#0A74C4" stop-opacity="0.75" />
         </linearGradient>
-        <clipPath id="glub-water-clip">
+        <clipPath id="glubly-water-clip">
           <circle :cx="CENTER" :cy="CENTER" :r="WATER_RADIUS" />
         </clipPath>
       </defs>
@@ -79,7 +79,7 @@ const ariaValueText = computed(
         :r="RADIUS"
         class="water-progress__ring"
         fill="none"
-        stroke="url(#glub-ring-gradient)"
+        stroke="url(#glubly-ring-gradient)"
         stroke-width="14"
         stroke-linecap="round"
         :stroke-dasharray="CIRCUMFERENCE"
@@ -87,13 +87,13 @@ const ariaValueText = computed(
         transform="rotate(-90 120 120)"
       />
 
-      <g clip-path="url(#glub-water-clip)">
+      <g clip-path="url(#glubly-water-clip)">
         <rect
           x="20"
           :y="waterSurfaceY"
           width="200"
           height="220"
-          fill="url(#glub-water-gradient)"
+          fill="url(#glubly-water-gradient)"
           class="water-progress__fill"
         />
         <g
@@ -163,7 +163,7 @@ const ariaValueText = computed(
 }
 
 .water-progress__wave {
-  animation: glub-wave 5s linear infinite;
+  animation: glubly-wave 5s linear infinite;
 }
 
 .water-progress__wave--slow {
@@ -216,16 +216,16 @@ const ariaValueText = computed(
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 
 .water-progress__percent--done {
-  color: var(--glub-success);
-  background: var(--glub-success-soft);
+  color: var(--glubly-success);
+  background: var(--glubly-success-soft);
 }
 
-@keyframes glub-wave {
+@keyframes glubly-wave {
   from {
     transform: translateX(0);
   }

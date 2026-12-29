@@ -41,10 +41,10 @@ function onClick(): void {
 }
 
 .sync-badge--spinning :deep(.q-icon) {
-  animation: glub-spin 1.1s linear infinite;
+  animation: glubly-spin 1.1s linear infinite;
 }
 
-@keyframes glub-spin {
+@keyframes glubly-spin {
   to {
     transform: rotate(360deg);
   }

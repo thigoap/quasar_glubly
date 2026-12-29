@@ -4,7 +4,7 @@ import type {
   ReminderNotification,
 } from './types';
 
-const NOTIFICATION_TAG_PREFIX = 'glub-reminder-';
+const NOTIFICATION_TAG_PREFIX = 'glubly-reminder-';
 const MAX_TIMEOUT_MS = 2_147_483_647;
 
 interface TimestampTriggerWindow extends Window {

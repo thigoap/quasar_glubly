@@ -175,7 +175,7 @@ function submit(): void {
   width: 40px;
   height: 40px;
   border-radius: 14px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 

@@ -1,4 +1,4 @@
--- Glub · initial schema
+-- Glubly · initial schema
 -- Run in the Supabase SQL editor or with `supabase db push`.
 --
 -- Tables (all protected by RLS, scoped to the authenticated user):

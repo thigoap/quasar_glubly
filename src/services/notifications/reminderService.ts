@@ -53,7 +53,7 @@ export async function applyReminderSchedule(
     await scheduler.schedule(notifications);
     return true;
   } catch (error) {
-    console.warn('[glub] Unable to schedule hydration reminders', error);
+    console.warn('[glubly] Unable to schedule hydration reminders', error);
     return false;
   }
 }

@@ -49,7 +49,7 @@ function toggleTheme(): void {
 </script>
 
 <template>
-  <q-layout view="hHh lpR fFf" class="glub-layout">
+  <q-layout view="hHh lpR fFf" class="glubly-layout">
     <q-header class="app-header" :class="{ 'app-header--dark': isDark }">
       <q-toolbar class="app-header__bar">
         <div class="app-header__brand">
@@ -103,15 +103,15 @@ function toggleTheme(): void {
 </template>
 
 <style scoped>
-.glub-layout {
+.glubly-layout {
   background: transparent;
 }
 
 .app-header {
-  background: var(--glub-header-bg);
-  color: var(--glub-text);
+  background: var(--glubly-header-bg);
+  color: var(--glubly-text);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--glub-border);
+  border-bottom: 1px solid var(--glubly-border);
   box-shadow: none;
   padding-top: env(safe-area-inset-top, 0px);
 }
@@ -145,7 +145,7 @@ function toggleTheme(): void {
 
 .app-header__tagline {
   font-size: 0.74rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -164,9 +164,9 @@ function toggleTheme(): void {
 }
 
 .bottom-nav-wrap {
-  background: var(--glub-header-bg);
+  background: var(--glubly-header-bg);
   backdrop-filter: blur(14px);
-  border-top: 1px solid var(--glub-border);
+  border-top: 1px solid var(--glubly-border);
   box-shadow: none;
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
@@ -193,7 +193,7 @@ function toggleTheme(): void {
   border: none;
   border-radius: 16px;
   background: transparent;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   font: inherit;
   cursor: pointer;
   transition:
@@ -211,7 +211,7 @@ function toggleTheme(): void {
 }
 
 .bottom-nav__item.is-active {
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 

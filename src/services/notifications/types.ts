@@ -14,7 +14,7 @@ export interface NotificationScheduler {
   readonly platform: 'web' | 'native';
   getPermission(): Promise<NotificationPermissionState>;
   requestPermission(): Promise<NotificationPermissionState>;
-  /** Replaces all pending Glub notifications with the given list. */
+  /** Replaces all pending Glubly notifications with the given list. */
   schedule(notifications: ReminderNotification[]): Promise<void>;
   cancelAll(): Promise<void>;
 }

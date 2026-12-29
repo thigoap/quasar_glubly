@@ -2,7 +2,7 @@
 withDefaults(defineProps<{ size?: number }>(), { size: 28 });
 
 // The PNG lives in /public, so Vite's base URL keeps it reachable on any deployment path.
-const logoSrc = `${import.meta.env.BASE_URL}glub_icon-transparent.png`;
+const logoSrc = `${import.meta.env.BASE_URL}glubly_icon-transparent.png`;
 </script>
 
 <template>

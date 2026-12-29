@@ -173,7 +173,7 @@ const selectedGoalReached = computed(() =>
   width: 68px;
   height: 68px;
   border-radius: 24px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
   margin-bottom: 4px;
 }
@@ -189,7 +189,7 @@ const selectedGoalReached = computed(() =>
   max-width: 360px;
   font-size: 0.9rem;
   line-height: 1.45;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .weekly-card__title,
@@ -220,7 +220,7 @@ const selectedGoalReached = computed(() =>
 .day-card__total {
   margin: 2px 0 0;
   font-size: 0.88rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .day-card__badge {
@@ -234,12 +234,12 @@ const selectedGoalReached = computed(() =>
 }
 
 .day-card__badge--met {
-  background: var(--glub-success-soft);
-  color: var(--glub-success);
+  background: var(--glubly-success-soft);
+  color: var(--glubly-success);
 }
 
 .day-card__badge--missed {
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 
@@ -247,9 +247,9 @@ const selectedGoalReached = computed(() =>
   margin: 0;
   padding: 14px;
   border-radius: 14px;
-  background: var(--glub-surface-muted);
+  background: var(--glubly-surface-muted);
   font-size: 0.88rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   text-align: center;
 }
 </style>

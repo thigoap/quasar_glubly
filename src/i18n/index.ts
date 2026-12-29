@@ -6,7 +6,7 @@
  * labels come from the built-in `pt-BR` language pack configured in quasar.config.ts.
  */
 export const messages = {
-  'app.name': 'Glub',
+  'app.name': 'Glubly',
   'app.tagline': 'Hidratação leve no seu dia',
   'app.description':
     'Lembretes gentis e registro rápido para você beber mais água ao longo do dia.',
@@ -77,7 +77,7 @@ export const messages = {
   'onboarding.step_of': 'Passo {current} de {total}',
   'onboarding.welcome.title': 'Hidrate-se com leveza',
   'onboarding.welcome.subtitle':
-    'O Glub ajuda você a beber água ao longo do dia, com registros rápidos e lembretes gentis — inclusive sem internet.',
+    'O Glubly ajuda você a beber água ao longo do dia, com registros rápidos e lembretes gentis — inclusive sem internet.',
   'onboarding.welcome.bullet_quick': 'Um toque para registrar cada gole',
   'onboarding.welcome.bullet_offline': 'Funciona offline e sincroniza depois',
   'onboarding.welcome.bullet_guest': 'Comece como convidado e entre com Google quando quiser',
@@ -136,14 +136,14 @@ export const messages = {
   'entry.time_aria': 'Horário do registro',
 
   'notifications.title': 'Hora de beber água 💧',
-  'notifications.body': 'Que tal um copo de água agora? Toque para registrar no Glub.',
+  'notifications.body': 'Que tal um copo de água agora? Toque para registrar no Glubly.',
   'notifications.permission_title': 'Ativar notificações?',
   'notifications.permission_message':
-    'Para enviar lembretes de hidratação, o Glub precisa da permissão de notificações deste dispositivo. Os lembretes são locais, funcionam offline e você pode desativá-los quando quiser em Ajustes.',
+    'Para enviar lembretes de hidratação, o Glubly precisa da permissão de notificações deste dispositivo. Os lembretes são locais, funcionam offline e você pode desativá-los quando quiser em Ajustes.',
   'notifications.permission_allow': 'Permitir',
   'notifications.permission_later': 'Agora não',
   'notifications.permission_denied':
-    'As notificações estão bloqueadas neste dispositivo. Para ativá-las, permita notificações para o Glub nas configurações do navegador ou do aparelho.',
+    'As notificações estão bloqueadas neste dispositivo. Para ativá-las, permita notificações para o Glubly nas configurações do navegador ou do aparelho.',
   'notifications.permission_denied_title': 'Permissão não concedida',
   'notifications.permission_unsupported':
     'Este navegador não oferece suporte a notificações locais. Você ainda pode acompanhar sua hidratação normalmente.',
@@ -249,7 +249,7 @@ export const messages = {
   'settings.account_sync_pending': '{count} registro(s) aguardando envio',
   'settings.about_section': 'Sobre',
   'settings.about_text':
-    'Glub · versão 0.1.0 · Seus dados ficam no dispositivo e, se você entrar com Google, também no seu projeto Supabase.',
+    'Glubly · versão 0.1.0 · Seus dados ficam no dispositivo e, se você entrar com Google, também no seu projeto Supabase.',
 
   'not_found.title': 'Página não encontrada',
   'not_found.subtitle': 'O endereço que você tentou abrir não existe.',

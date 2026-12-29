@@ -1,12 +1,12 @@
 /**
  * Tiny typed IndexedDB wrapper for the local-first store.
  *
- * Database: `glub-local` (version 1)
+ * Database: `glubly-local` (version 1)
  * - `water_entries` (keyPath: id)
  * - `preferences`   (keyPath: id) — singleton with id `preferences`
  * - `meta`          (keyPath: key) — sync metadata
  */
-export const DB_NAME = 'glub-local';
+export const DB_NAME = 'glubly-local';
 export const DB_VERSION = 1;
 
 export const STORE_ENTRIES = 'water_entries';

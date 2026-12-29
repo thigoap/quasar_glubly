@@ -64,7 +64,7 @@ const emit = defineEmits<{
   min-height: 60px;
   padding: 6px 8px 6px 12px;
   border-radius: 16px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
 }
 
 .entry-row__icon {
@@ -74,7 +74,7 @@ const emit = defineEmits<{
   width: 36px;
   height: 36px;
   border-radius: 12px;
-  background: var(--glub-surface);
+  background: var(--glubly-surface);
   color: var(--q-primary);
   flex-shrink: 0;
 }
@@ -94,7 +94,7 @@ const emit = defineEmits<{
 
 .entry-row__time {
   font-size: 0.82rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .entry-row__actions {

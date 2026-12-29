@@ -292,7 +292,7 @@ function removeFixedTime(time: string): void {
 .schedule__label {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .schedule__toggle {
@@ -324,7 +324,7 @@ function removeFixedTime(time: string): void {
 .schedule__hint {
   margin: 0;
   font-size: 0.85rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .schedule__add-time {
@@ -362,7 +362,7 @@ function removeFixedTime(time: string): void {
   min-width: 0;
   padding: 4px 0;
   border-radius: 12px;
-  border: 1.5px solid var(--glub-border);
+  border: 1.5px solid var(--glubly-border);
   background: transparent;
   color: inherit;
   font: inherit;
@@ -393,8 +393,8 @@ function removeFixedTime(time: string): void {
 }
 
 .schedule__banner {
-  background: var(--glub-warning-soft);
-  color: var(--glub-warning);
+  background: var(--glubly-warning-soft);
+  color: var(--glubly-warning);
   font-size: 0.85rem;
 }
 </style>

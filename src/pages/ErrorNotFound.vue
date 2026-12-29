@@ -51,7 +51,7 @@ import { t } from '@/i18n';
   width: 68px;
   height: 68px;
   border-radius: 24px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 
@@ -74,7 +74,7 @@ import { t } from '@/i18n';
   margin: 0 0 10px;
   font-size: 0.92rem;
   line-height: 1.45;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .not-found__btn {

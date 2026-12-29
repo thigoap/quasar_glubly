@@ -266,7 +266,7 @@ function statusTextFor(cell: CalendarCell): string {
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .calendar__grid {
@@ -299,7 +299,7 @@ function statusTextFor(cell: CalendarCell): string {
 }
 
 .calendar__cell:not(:disabled):hover {
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
 }
 
 .calendar__cell:not(:disabled):active {
@@ -331,8 +331,8 @@ function statusTextFor(cell: CalendarCell): string {
 
 .calendar__cell.is-met .calendar__marker {
   border-radius: 999px;
-  background: var(--glub-success-soft);
-  color: var(--glub-success);
+  background: var(--glubly-success-soft);
+  color: var(--glubly-success);
 }
 
 .calendar__partial-wrap {
@@ -340,7 +340,7 @@ function statusTextFor(cell: CalendarCell): string {
   width: 22px;
   height: 4px;
   border-radius: 999px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   overflow: hidden;
 }
 

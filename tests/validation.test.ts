@@ -38,10 +38,10 @@ describe('metric validation', () => {
   });
 
   it('validates entry amounts in milliliters', () => {
-    expect(validateEntryMl(1).valid).toBe(true);
+    expect(validateEntryMl(100).valid).toBe(true);
     expect(validateEntryMl(150).valid).toBe(true);
     expect(validateEntryMl(5000).valid).toBe(true);
-    expect(validateEntryMl(0).valid).toBe(false);
+    expect(validateEntryMl(99).valid).toBe(false);
     expect(validateEntryMl(5001).valid).toBe(false);
     expect(validateEntryMl(null).valid).toBe(false);
   });

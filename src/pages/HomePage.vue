@@ -197,8 +197,8 @@ onMounted(() => {
 
 <style scoped>
 .auth-banner {
-  background: var(--glub-warning-soft);
-  color: var(--glub-text);
+  background: var(--glubly-warning-soft);
+  color: var(--glubly-text);
   border-color: transparent;
   padding: 12px 14px;
 }
@@ -236,7 +236,7 @@ onMounted(() => {
 .hero__subtitle {
   margin: 4px 0 0;
   font-size: 0.95rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .progress-card {
@@ -251,8 +251,8 @@ onMounted(() => {
   gap: 10px;
   padding: 10px 14px;
   border-radius: 16px;
-  background: var(--glub-success-soft);
-  color: var(--glub-success);
+  background: var(--glubly-success-soft);
+  color: var(--glubly-success);
 }
 
 .goal-banner__text {
@@ -275,8 +275,8 @@ onMounted(() => {
   gap: 4px;
   padding: 10px 8px;
   border-radius: 16px;
-  background: var(--glub-surface-muted);
-  border: 1px solid var(--glub-border);
+  background: var(--glubly-surface-muted);
+  border: 1px solid var(--glubly-border);
   text-align: center;
   min-width: 0;
 }
@@ -286,7 +286,7 @@ onMounted(() => {
   font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .stats__value {
@@ -308,19 +308,19 @@ onMounted(() => {
 }
 
 .stats__number--streak {
-  color: var(--glub-warning);
+  color: var(--glubly-warning);
 }
 
 .stats__unit {
   font-size: 0.74rem;
   font-weight: 600;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .stats__hint {
   font-size: 0.68rem;
   line-height: 1.2;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .card-head {
@@ -364,7 +364,7 @@ onMounted(() => {
   width: 60px;
   height: 60px;
   border-radius: 22px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
   margin-bottom: 4px;
 }
@@ -379,6 +379,6 @@ onMounted(() => {
   max-width: 340px;
   font-size: 0.88rem;
   line-height: 1.4;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 </style>

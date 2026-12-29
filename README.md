@@ -1,6 +1,6 @@
-# Glub
+# Glubly
 
-Glub is a lightweight hydration reminder app built with **Quasar Framework (Vue 3 + TypeScript)**. It is local-first: every water entry and preference is saved on the device first (IndexedDB) and optionally synchronized with Supabase when the user signs in with Google.
+Glubly is a lightweight hydration reminder app built with **Quasar Framework (Vue 3 + TypeScript)**. It is local-first: every water entry and preference is saved on the device first (IndexedDB) and optionally synchronized with Supabase when the user signs in with Google.
 
 - **Phase 1 MVP scope**: offline hydration tracking, one-tap quick add, onboarding, history calendar, settings, custom local reminder schedules, Google sign-in, guest-to-account sync, PWA and Capacitor modes.
 - **Language**: the code, comments, tests and this README are in English. Every user-facing string (menus, labels, dialogs and notifications) is in **Brazilian Portuguese (pt-BR)** and lives in a single catalog at `src/i18n/index.ts`. Quasar's own component strings also use the built-in `pt-BR` language pack.
@@ -67,7 +67,7 @@ VITE_AUTH_REDIRECT_URL=
 
 - `VITE_SUPABASE_URL` — project URL.
 - `VITE_SUPABASE_ANON_KEY` — public **anon** key. **Never** put the `service_role` key (or any secret) in this file or in the client bundle: everything prefixed with `VITE_` is shipped to the browser.
-- `VITE_AUTH_REDIRECT_URL` — optional OAuth redirect URL. Leave empty on web/PWA (the app uses its own origin automatically). Native Capacitor builds should use the custom scheme `app.glub.mobile://auth-callback`.
+- `VITE_AUTH_REDIRECT_URL` — optional OAuth redirect URL. Leave empty on web/PWA (the app uses its own origin automatically). Native Capacitor builds should use the custom scheme `app.glubly.mobile://auth-callback`.
 
 Quasar exposes variables with the `VITE_` prefix because `quasar.config.ts` sets `build.env.clientPrefix: 'VITE_'`. Leave the values empty to keep guest/offline mode: the Supabase client is `null`, the “Entrar com Google” button is disabled with an explanatory hint, and no network calls are made.
 
@@ -83,7 +83,7 @@ Quasar exposes variables with the `VITE_` prefix because `quasar.config.ts` sets
 3. Enable Google as an auth provider: **Authentication → Providers → Google**. Create an OAuth client in Google Cloud Console (Web application) and paste its client ID/secret into Supabase. Add this **Authorized redirect URI** in Google Cloud:
    `https://<project-ref>.supabase.co/auth/v1/callback`
 4. In **Authentication → URL Configuration**, add the URLs the app is served from to _Redirect URLs_ (for example `http://localhost:9000/**` and your production PWA origin). Hash routing is used, so the redirect lands on the app root and Supabase appends the PKCE `code` there.
-5. For native builds, also add `app.glub.mobile://auth-callback` to the Redirect URLs and set `VITE_AUTH_REDIRECT_URL=app.glub.mobile://auth-callback` before building.
+5. For native builds, also add `app.glubly.mobile://auth-callback` to the Redirect URLs and set `VITE_AUTH_REDIRECT_URL=app.glubly.mobile://auth-callback` before building.
 
 ### How sync works
 
@@ -118,8 +118,8 @@ npx quasar build -m pwa
 # static output in dist/pwa — serve over HTTPS (or localhost)
 ```
 
-- Manifest: `src-pwa/manifest.json` (`Glub — Hidratação diária`, pt-BR, standalone, water-blue theme `#0a74c4`).
-- Icons in `public/icons/` are still the scaffold placeholders; replace them with the Glub drop logo before publishing.
+- Manifest: `src-pwa/manifest.json` (`Glubly — Hidratação diária`, pt-BR, standalone, water-blue theme `#0a74c4`).
+- Icons in `public/icons/` are still the scaffold placeholders; replace them with the Glubly drop logo before publishing.
 - Offline: the Workbox service worker precaches the app shell, and IndexedDB holds all data.
 
 ## Capacitor (native) build
@@ -133,20 +133,20 @@ npx cap add android
 npx cap add ios          # macOS + Xcode only
 cd ..
 
-# set VITE_AUTH_REDIRECT_URL=app.glub.mobile://auth-callback in .env first
+# set VITE_AUTH_REDIRECT_URL=app.glubly.mobile://auth-callback in .env first
 npx quasar build -m capacitor -T android
 npx quasar build -m capacitor -T ios
 ```
 
-- Config: `src-capacitor/capacitor.config.ts` (`appId: 'app.glub.mobile'`, `appName: 'Glub'`, `androidScheme: 'https'`).
+- Config: `src-capacitor/capacitor.config.ts` (`appId: 'app.glubly.mobile'`, `appName: 'Glubly'`, `androidScheme: 'https'`).
 - Plugins are already installed in `src-capacitor/package.json` and the root `package.json`: `@capacitor/local-notifications`, `@capacitor/app`, `@capacitor/browser`.
-- Google OAuth on native opens the system browser (`@capacitor/browser`) and exchanges the PKCE code received through the `appUrlOpen` deep link. Register the `app.glub.mobile` scheme in the generated platform project (Android intent-filter / iOS URL type). For Android 13+, declare `POST_NOTIFICATIONS`; if you rely on exact alarms (`allowWhileIdle`), also add `SCHEDULE_EXACT_ALARM` in the generated `AndroidManifest.xml`.
+- Google OAuth on native opens the system browser (`@capacitor/browser`) and exchanges the PKCE code received through the `appUrlOpen` deep link. Register the `app.glubly.mobile` scheme in the generated platform project (Android intent-filter / iOS URL type). For Android 13+, declare `POST_NOTIFICATIONS`; if you rely on exact alarms (`allowWhileIdle`), also add `SCHEDULE_EXACT_ALARM` in the generated `AndroidManifest.xml`.
 
 ## Project structure
 
 ```text
 src/
-  boot/glub.ts                 # loads local data, restores session, wires sync & reminders before first render
+  boot/glubly.ts                 # loads local data, restores session, wires sync & reminders before first render
   domain/                      # pure business rules: hydration math/streak, reminder schedule expansion
   i18n/index.ts                # central pt-BR message catalog + t()
   services/
@@ -169,7 +169,7 @@ supabase/migrations/0001_init.sql
 tests/                         # Vitest suites
 ```
 
-### Local database (`glub-local`, IndexedDB v1)
+### Local database (`glubly-local`, IndexedDB v1)
 
 - `water_entries` (keyPath `id`, index `ownerId`)
 - `preferences` (singleton row with id `'preferences'`)

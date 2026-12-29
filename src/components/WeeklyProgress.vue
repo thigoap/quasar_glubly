@@ -101,13 +101,13 @@ const summaryAria = computed(
 .weekly__goal-days {
   margin: 0;
   font-size: 0.9rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .weekly__average {
   margin: 0;
   font-size: 0.82rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .weekly__bars {
@@ -129,7 +129,7 @@ const summaryAria = computed(
   max-width: 26px;
   height: 68px;
   border-radius: 999px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   display: flex;
   align-items: flex-end;
   overflow: hidden;
@@ -155,7 +155,7 @@ const summaryAria = computed(
 .weekly__bar-label {
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .weekly__bar-col.is-today .weekly__bar-label {

@@ -19,7 +19,7 @@ export function setAuthChangeHandler(handler: AuthChangeHandler | null): void {
 export function resolveOAuthRedirectUrl(): string {
   const configured = (import.meta.env.VITE_AUTH_REDIRECT_URL ?? '').trim();
   if (Capacitor.isNativePlatform()) {
-    return configured || 'app.glub.mobile://auth-callback';
+    return configured || 'app.glubly.mobile://auth-callback';
   }
   if (configured) return configured;
   const base = import.meta.env.BASE_URL || '/';
@@ -165,7 +165,7 @@ export const useAuthStore = defineStore('auth', {
           void this.handleNativeCallback(url, redirectBase);
         });
       } catch (error) {
-        console.warn('[glub] Unable to listen for native auth callbacks', error);
+        console.warn('[glubly] Unable to listen for native auth callbacks', error);
       }
     },
 

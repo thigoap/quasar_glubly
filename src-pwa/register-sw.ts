@@ -27,6 +27,6 @@ register(import.meta.env.QUASAR_SERVICE_WORKER_FILE, {
   },
 
   error(error) {
-    console.warn('[glub] Service worker registration error', error);
+    console.warn('[glubly] Service worker registration error', error);
   },
 });

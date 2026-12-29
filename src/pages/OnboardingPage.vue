@@ -382,7 +382,7 @@ async function complete(withReminders: boolean): Promise<void> {
 
 .onboarding-brand__tagline {
   font-size: 0.82rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .onboarding-progress {
@@ -403,7 +403,7 @@ async function complete(withReminders: boolean): Promise<void> {
   height: 6px;
   flex: 1;
   border-radius: 999px;
-  background: var(--glub-border);
+  background: var(--glubly-border);
   transition: background-color 0.2s ease;
 }
 
@@ -415,7 +415,7 @@ async function complete(withReminders: boolean): Promise<void> {
 .onboarding-progress__label {
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   white-space: nowrap;
 }
 
@@ -449,7 +449,7 @@ async function complete(withReminders: boolean): Promise<void> {
   width: 58px;
   height: 58px;
   border-radius: 20px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 
@@ -469,7 +469,7 @@ async function complete(withReminders: boolean): Promise<void> {
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.5;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .onboarding-bullets {
@@ -487,8 +487,8 @@ async function complete(withReminders: boolean): Promise<void> {
   gap: 12px;
   padding: 10px 12px;
   border-radius: 16px;
-  background: var(--glub-surface-muted);
-  border: 1px solid var(--glub-border);
+  background: var(--glubly-surface-muted);
+  border: 1px solid var(--glubly-border);
   font-size: 0.92rem;
   font-weight: 500;
 }
@@ -500,7 +500,7 @@ async function complete(withReminders: boolean): Promise<void> {
   width: 36px;
   height: 36px;
   border-radius: 12px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
   flex-shrink: 0;
 }
@@ -546,9 +546,9 @@ async function complete(withReminders: boolean): Promise<void> {
   min-height: 40px;
   padding: 0 14px;
   border-radius: 999px;
-  border: 1.5px solid var(--glub-border);
+  border: 1.5px solid var(--glubly-border);
   background: transparent;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   font: inherit;
   font-size: 0.86rem;
   font-weight: 700;
@@ -565,7 +565,7 @@ async function complete(withReminders: boolean): Promise<void> {
 }
 
 .onboarding-preset.is-active {
-  background: var(--glub-water-soft-strong);
+  background: var(--glubly-water-soft-strong);
   border-color: var(--q-primary);
   color: var(--q-primary);
 }
@@ -594,8 +594,8 @@ async function complete(withReminders: boolean): Promise<void> {
   gap: 14px;
   padding: 12px 14px;
   border-radius: 16px;
-  background: var(--glub-surface-muted);
-  border: 1px solid var(--glub-border);
+  background: var(--glubly-surface-muted);
+  border: 1px solid var(--glubly-border);
   margin-top: 4px;
 }
 
@@ -613,7 +613,7 @@ async function complete(withReminders: boolean): Promise<void> {
 .onboarding-toggle-row__hint {
   font-size: 0.82rem;
   line-height: 1.35;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .onboarding-note {
@@ -622,10 +622,10 @@ async function complete(withReminders: boolean): Promise<void> {
   gap: 8px;
   padding: 10px 12px;
   border-radius: 14px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   font-size: 0.82rem;
   line-height: 1.4;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .onboarding-note .q-icon {
@@ -638,7 +638,7 @@ async function complete(withReminders: boolean): Promise<void> {
   text-align: center;
   font-size: 0.74rem;
   line-height: 1.4;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -506,7 +506,7 @@ function confirmSignOut(): void {
   width: 38px;
   height: 38px;
   border-radius: 13px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
   flex-shrink: 0;
 }
@@ -523,7 +523,7 @@ function confirmSignOut(): void {
 .settings-label {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .settings-btn {
@@ -546,7 +546,7 @@ function confirmSignOut(): void {
   margin: 0;
   font-size: 0.8rem;
   line-height: 1.4;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .theme-options {
@@ -565,9 +565,9 @@ function confirmSignOut(): void {
   min-height: 62px;
   padding: 8px 4px;
   border-radius: 16px;
-  border: 1.5px solid var(--glub-border);
+  border: 1.5px solid var(--glubly-border);
   background: transparent;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   font: inherit;
   font-size: 0.82rem;
   font-weight: 700;
@@ -584,7 +584,7 @@ function confirmSignOut(): void {
 }
 
 .theme-option.is-active {
-  background: var(--glub-water-soft-strong);
+  background: var(--glubly-water-soft-strong);
   border-color: var(--q-primary);
   color: var(--q-primary);
 }
@@ -596,8 +596,8 @@ function confirmSignOut(): void {
   gap: 14px;
   padding: 12px 14px;
   border-radius: 16px;
-  background: var(--glub-surface-muted);
-  border: 1px solid var(--glub-border);
+  background: var(--glubly-surface-muted);
+  border: 1px solid var(--glubly-border);
 }
 
 .reminder-toggle__text {
@@ -614,7 +614,7 @@ function confirmSignOut(): void {
 .reminder-toggle__hint {
   font-size: 0.82rem;
   line-height: 1.35;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .reminder-preview {
@@ -623,8 +623,8 @@ function confirmSignOut(): void {
   gap: 8px;
   padding: 10px 12px;
   border-radius: 14px;
-  background: var(--glub-water-soft);
-  color: var(--glub-text);
+  background: var(--glubly-water-soft);
+  color: var(--glubly-text);
   font-size: 0.86rem;
   font-weight: 600;
   line-height: 1.35;
@@ -637,13 +637,13 @@ function confirmSignOut(): void {
 }
 
 .reminder-preview--muted {
-  background: var(--glub-surface-muted);
-  color: var(--glub-text-soft);
+  background: var(--glubly-surface-muted);
+  color: var(--glubly-text-soft);
   font-weight: 500;
 }
 
 .reminder-preview--muted .q-icon {
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .reminder-note,
@@ -651,7 +651,7 @@ function confirmSignOut(): void {
   margin: 0;
   font-size: 0.78rem;
   line-height: 1.45;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .account-guest {
@@ -667,7 +667,7 @@ function confirmSignOut(): void {
   width: 58px;
   height: 58px;
   border-radius: 20px;
-  background: var(--glub-water-soft);
+  background: var(--glubly-water-soft);
   color: var(--q-primary);
 }
 
@@ -681,7 +681,7 @@ function confirmSignOut(): void {
   margin: 0;
   font-size: 0.88rem;
   line-height: 1.45;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .account-signed {
@@ -725,7 +725,7 @@ function confirmSignOut(): void {
 
 .account-identity__email {
   font-size: 0.84rem;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
   overflow-wrap: anywhere;
 }
 
@@ -735,8 +735,8 @@ function confirmSignOut(): void {
   gap: 6px;
   padding: 12px 14px;
   border-radius: 16px;
-  background: var(--glub-surface-muted);
-  border: 1px solid var(--glub-border);
+  background: var(--glubly-surface-muted);
+  border: 1px solid var(--glubly-border);
 }
 
 .sync-panel__row {
@@ -754,7 +754,7 @@ function confirmSignOut(): void {
   margin: 0;
   font-size: 0.8rem;
   line-height: 1.35;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 .sync-panel__meta--error {
@@ -765,7 +765,7 @@ function confirmSignOut(): void {
   margin: 0;
   font-size: 0.84rem;
   line-height: 1.5;
-  color: var(--glub-text-soft);
+  color: var(--glubly-text-soft);
 }
 
 @media (prefers-reduced-motion: reduce) {
