@@ -16,7 +16,11 @@ export default defineConfig((/* ctx */) => {
     boot: ['glubly'],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
-    css: ['~@fontsource-variable/fredoka/index.css', 'app.scss'],
+    css: [
+      '~@fontsource-variable/fredoka/index.css',
+      '~@fontsource-variable/baloo-2/index.css',
+      'app.scss',
+    ],
 
     // https://github.com/quasarframework/quasar/tree/dev/extras
     extras: [

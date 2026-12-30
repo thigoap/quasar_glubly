@@ -253,7 +253,7 @@ function statusTextFor(cell: CalendarCell): string {
 }
 
 .calendar__month {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1.02rem;
   text-align: center;
   flex: 1;

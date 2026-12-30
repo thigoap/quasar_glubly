@@ -21,6 +21,7 @@
     "@capacitor/browser": "^9.0.3",
     "@capacitor/core": "^9.2.1",
     "@capacitor/local-notifications": "^9.0.1",
+    "@fontsource-variable/baloo-2": "^6.0.2",
     "@fontsource-variable/fredoka": "^6.0.0",
     "@quasar/extras": "^2.1.0",
     "@supabase/supabase-js": "^2.121.0",

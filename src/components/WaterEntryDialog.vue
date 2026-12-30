@@ -182,7 +182,7 @@ function submit(): void {
 .entry-dialog__title {
   margin: 0;
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .entry-dialog__body {

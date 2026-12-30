@@ -94,7 +94,7 @@ const summaryAria = computed(
 .weekly__total {
   margin: 0;
   font-size: 1.00rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.01em;
 }
 

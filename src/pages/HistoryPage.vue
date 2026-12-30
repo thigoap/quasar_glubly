@@ -214,7 +214,7 @@ const selectedGoalReached = computed(() =>
 .day-card__title {
   margin: 0;
   font-size: 1.05rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .day-card__total {

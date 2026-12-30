@@ -2,10 +2,10 @@
 import { useQuasar } from 'quasar';
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import SyncBadge from '@/components/SyncBadge.vue';
+/* import SyncBadge from '@/components/SyncBadge.vue'; */
 import WaterDropLogo from '@/components/WaterDropLogo.vue';
 import { t, type MessageKey } from '@/i18n';
-import { usePreferencesStore } from '@/stores/preferences';
+/* import { usePreferencesStore } from '@/stores/preferences'; */
 
 type TabName = 'home' | 'history' | 'settings';
 
@@ -19,7 +19,7 @@ interface NavTab {
 const $q = useQuasar();
 const route = useRoute();
 const router = useRouter();
-const preferences = usePreferencesStore();
+/* const preferences = usePreferencesStore(); */
 
 const tabs: NavTab[] = [
   { name: 'home', labelKey: 'nav.home', icon: 'water_drop', activeIcon: 'water_drop' },
@@ -43,9 +43,10 @@ function navigate(name: TabName): void {
   if (route.name !== name) void router.push({ name });
 }
 
+/*
 function toggleTheme(): void {
   void preferences.setTheme(isDark.value ? 'light' : 'dark');
-}
+} */
 </script>
 
 <template>
@@ -61,7 +62,8 @@ function toggleTheme(): void {
         </div>
 
         <div class="app-header__actions">
-          <SyncBadge />
+          <!-- <SyncBadge /> -->
+          <!--
           <q-btn
             flat
             round
@@ -70,9 +72,9 @@ function toggleTheme(): void {
             color="primary"
             :aria-label="t('theme.toggle_aria')"
             @click="toggleTheme"
-          >
+          > 
             <q-tooltip>{{ t('theme.toggle_aria') }}</q-tooltip>
-          </q-btn>
+          </q-btn> -->
         </div>
       </q-toolbar>
     </q-header>
@@ -95,7 +97,7 @@ function toggleTheme(): void {
           <span class="bottom-nav__icon">
             <q-icon :name="activeTab === tab.name ? tab.activeIcon : tab.icon" size="24px" />
           </span>
-          <span class="bottom-nav__label">{{ t(tab.labelKey) }}</span>
+          <!-- <span class="bottom-nav__label">{{ t(tab.labelKey) }}</span> -->
         </button>
       </nav>
     </q-footer>
@@ -125,6 +127,7 @@ function toggleTheme(): void {
 .app-header__brand {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   min-width: 0;
   flex: 1;
@@ -138,8 +141,8 @@ function toggleTheme(): void {
 }
 
 .app-header__name {
-  font-size: 1.2rem;
-  font-weight: 800;
+  font-size: 1.6rem;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
