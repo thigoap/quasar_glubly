@@ -227,19 +227,19 @@ const selectedGoalReached = computed(() =>
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 5px 12px;
+  padding: 4px 0px;
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 700;
 }
 
 .day-card__badge--met {
-  background: var(--glubly-success-soft);
+  /*background: var(--glubly-success-soft);*/
   color: var(--glubly-success);
 }
 
 .day-card__badge--missed {
-  background: var(--glubly-water-soft);
+  /*background: var(--glubly-water-soft);*/
   color: var(--q-primary);
 }
 

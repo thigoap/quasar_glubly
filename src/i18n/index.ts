@@ -77,7 +77,7 @@ export const messages = {
   'onboarding.step_of': 'Passo {current} de {total}',
   'onboarding.welcome.title': 'Hidrate-se com leveza',
   'onboarding.welcome.subtitle':
-    'O Glubly ajuda você a beber água ao longo do dia, com registros rápidos e lembretes gentis — inclusive sem internet.',
+    'O Glubly ajuda você a beber água ao longo do dia, com registros rápidos e lembretes gentis.',
   'onboarding.welcome.bullet_quick': 'Um toque para registrar cada gole',
   'onboarding.welcome.bullet_offline': 'Funciona offline e sincroniza depois',
   'onboarding.welcome.bullet_guest': 'Comece como convidado e entre com Google quando quiser',
@@ -90,7 +90,7 @@ export const messages = {
   'onboarding.goal.label': 'Meta diária de água (ml)',
   'onboarding.goal.helper':
     'Escolha uma meta que faça sentido para você. Não é orientação médica e você pode ajustar quando quiser.',
-  'onboarding.reminders.title': 'Lembretes gentis',
+  'onboarding.reminders.title': 'Lembretes',
   'onboarding.reminders.subtitle':
     'Ative notificações locais para receber um lembrete nos horários que escolher. Elas funcionam sem internet e pausam sozinhas quando você bate a meta do dia.',
   'onboarding.reminders.cta': 'Começar a usar',

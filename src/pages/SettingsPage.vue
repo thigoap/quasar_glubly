@@ -259,7 +259,6 @@ function confirmSignOut(): void {
         unelevated
         no-caps
         color="primary"
-        icon="check"
         class="settings-btn"
         :label="t('common.save')"
         @click="saveName"
@@ -296,7 +295,6 @@ function confirmSignOut(): void {
         unelevated
         no-caps
         color="primary"
-        icon="check"
         class="settings-btn"
         :label="t('common.save')"
         @click="saveGoal"
@@ -373,7 +371,6 @@ function confirmSignOut(): void {
         unelevated
         no-caps
         color="primary"
-        icon="notifications"
         class="settings-btn"
         :label="savingReminders ? t('reminders.saving') : t('reminders.save')"
         :loading="savingReminders"
@@ -402,7 +399,6 @@ function confirmSignOut(): void {
           unelevated
           no-caps
           color="primary"
-          icon="login"
           class="settings-btn settings-btn--wide"
           :label="auth.signingIn ? t('settings.signing_in') : t('settings.guest_sign_in')"
           :loading="auth.signingIn"

@@ -208,7 +208,7 @@ function submit(): void {
 }
 
 .entry-dialog__submit {
-  border-radius: 12px;
+  border-radius: 50px;
   padding-inline: 18px;
 }
 </style>

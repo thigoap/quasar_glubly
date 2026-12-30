@@ -133,7 +133,7 @@ async function complete(withReminders: boolean): Promise<void> {
         <WaterDropLogo :size="46" />
         <div class="onboarding-brand__text">
           <span class="onboarding-brand__name">{{ t('app.name') }}</span>
-          <span class="onboarding-brand__tagline">{{ t('app.tagline') }}</span>
+          <!-- <span class="onboarding-brand__tagline">{{ t('app.tagline') }}</span> -->
         </div>
       </header>
 
@@ -190,7 +190,6 @@ async function complete(withReminders: boolean): Promise<void> {
             size="lg"
             class="onboarding-cta"
             :label="t('onboarding.welcome.cta')"
-            icon-right="arrow_forward"
             @click="goToProfile"
           />
         </div>
@@ -282,7 +281,6 @@ async function complete(withReminders: boolean): Promise<void> {
               color="primary"
               class="onboarding-actions__btn onboarding-actions__btn--primary"
               :label="t('common.next')"
-              icon-right="arrow_forward"
               @click="goToReminders"
             />
           </div>
@@ -486,9 +484,9 @@ async function complete(withReminders: boolean): Promise<void> {
   align-items: center;
   gap: 12px;
   padding: 10px 12px;
-  border-radius: 16px;
+  /*border-radius: 16px;
   background: var(--glubly-surface-muted);
-  border: 1px solid var(--glubly-border);
+  border: 1px solid var(--glubly-border);*/
   font-size: 0.92rem;
   font-weight: 500;
 }
@@ -508,7 +506,7 @@ async function complete(withReminders: boolean): Promise<void> {
 .onboarding-cta {
   margin-top: 8px;
   min-height: 52px;
-  border-radius: 16px;
+  border-radius: 50px;
   font-weight: 700;
   width: 100%;
 }
@@ -579,7 +577,7 @@ async function complete(withReminders: boolean): Promise<void> {
 .onboarding-actions__btn {
   flex: 1;
   min-height: 50px;
-  border-radius: 14px;
+  border-radius: 50px;
   font-weight: 700;
 }
 
@@ -593,9 +591,9 @@ async function complete(withReminders: boolean): Promise<void> {
   justify-content: space-between;
   gap: 14px;
   padding: 12px 14px;
-  border-radius: 16px;
+  /* border-radius: 8px;
   background: var(--glubly-surface-muted);
-  border: 1px solid var(--glubly-border);
+  border: 1px solid var(--glubly-border); */
   margin-top: 4px;
 }
 
@@ -621,7 +619,7 @@ async function complete(withReminders: boolean): Promise<void> {
   align-items: flex-start;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--glubly-water-soft);
   font-size: 0.82rem;
   line-height: 1.4;

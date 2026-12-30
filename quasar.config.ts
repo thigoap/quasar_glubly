@@ -1,6 +1,8 @@
 // Configuration for your app
 // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file
 
+import fs from 'node:fs';
+import path from 'node:path';
 import { defineConfig } from '#q-app';
 
 export default defineConfig((/* ctx */) => {
@@ -14,7 +16,7 @@ export default defineConfig((/* ctx */) => {
     boot: ['glubly'],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
-    css: ['app.scss'],
+    css: ['~@fontsource-variable/fredoka/index.css', 'app.scss'],
 
     // https://github.com/quasarframework/quasar/tree/dev/extras
     extras: [
@@ -25,7 +27,6 @@ export default defineConfig((/* ctx */) => {
       // 'themify',
       // 'line-awesome',
 
-      'roboto-font', // optional, you are not bound to it
       'material-icons', // optional, you are not bound to it
     ],
 
@@ -60,7 +61,41 @@ export default defineConfig((/* ctx */) => {
       // minify: false,
       // distDir
 
-      // extendViteConf (viteConf) {},
+      extendViteConf(viteConf) {
+        // Quasar may alias Capacitor packages to src-capacitor/node_modules when a
+        // Capacitor folder is present. If those deps aren't installed there (common
+        // for SPA/web dev), resolution fails. Fall back to the project root copies.
+        const alias = viteConf.resolve?.alias;
+        if (alias && typeof alias === 'object' && !Array.isArray(alias)) {
+          const aliasMap = alias as Record<string, string>;
+          const rootNodeModules = path.resolve('node_modules');
+          for (const dep of [
+            '@capacitor/core',
+            '@capacitor/app',
+            '@capacitor/browser',
+            '@capacitor/local-notifications',
+          ]) {
+            const target = aliasMap[dep];
+            if (typeof target === 'string' && target.includes('src-capacitor')) {
+              const rootPkg = path.join(rootNodeModules, dep, 'package.json');
+              if (fs.existsSync(rootPkg) && !fs.existsSync(path.join(target, 'package.json'))) {
+                aliasMap[dep] = path.join(rootNodeModules, dep);
+              }
+            }
+          }
+        }
+
+        viteConf.optimizeDeps ??= {};
+        const include = (viteConf.optimizeDeps.include ??= []);
+        for (const dep of [
+          '@capacitor/core',
+          '@capacitor/app',
+          '@capacitor/browser',
+          '@capacitor/local-notifications',
+        ]) {
+          if (!include.includes(dep)) include.push(dep);
+        }
+      },
       // viteVuePluginOptions: {},
 
       // to write components with JSX/TSX:

@@ -53,6 +53,7 @@ body.body--dark {
   background:
     radial-gradient(circle at 12% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
     linear-gradient(180deg, #081420 0%, #0b1c2e 100%) fixed;
+  background: #0b1c2e;
 }
 
 .q-layout {
@@ -60,6 +61,13 @@ body.body--dark {
 }
 
 body {
+  font-family:
+    'Fredoka Variable',
+    -apple-system,
+    'Helvetica Neue',
+    Helvetica,
+    Arial,
+    sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
