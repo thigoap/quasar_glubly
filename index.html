@@ -9,6 +9,18 @@
       content="Lembretes gentis e registro rápido para você beber mais água ao longo do dia."
     />
     <meta name="theme-color" content="#0a74c4" />
+
+    <!-- Paint the startup canvas brand blue before CSS/JS loads; once Quasar
+         adds body--light/body--dark, app.scss takes over the page background. -->
+    <style>
+      html {
+        background: #0a74c4;
+      }
+      body:not(.body--light):not(.body--dark) {
+        background: #0a74c4;
+      }
+    </style>
+
     <meta name="format-detection" content="telephone=no" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />

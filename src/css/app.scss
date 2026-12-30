@@ -80,7 +80,7 @@ body {
 .surface-card-x {
   background: var(--glubly-surface);
   border: 1px solid var(--glubly-border);
-  border-radius: 12px;
+  border-radius: 8px;
   box-shadow: var(--glubly-shadow);
 }
 
@@ -141,7 +141,7 @@ body {
 
 // Quasar dialogs and notify cards should respect the rounded language of the app.
 .q-dialog .q-card {
-  border-radius: 20px;
+  border-radius: 8px;
 }
 
 .q-dialog__backdrop {

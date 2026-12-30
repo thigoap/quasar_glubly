@@ -4,6 +4,7 @@
   "description": "Quasar Capacitor Folder",
   "private": true,
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
     "@capacitor/app": "^9.0.3",
     "@capacitor/browser": "^9.0.3",
     "@capacitor/core": "^9.0.0",

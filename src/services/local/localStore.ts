@@ -57,6 +57,15 @@ function requestToPromise<T>(request: IDBRequest<T>): Promise<T> {
 }
 
 /**
+ * IndexedDB structured clone rejects Vue/Pinia reactive Proxies (including
+ * nested ones such as `preferences.reminders`). All persisted records are
+ * plain JSON data, so a JSON round-trip strips proxies before `put`.
+ */
+function toPlainClone<T>(value: T): T {
+  return JSON.parse(JSON.stringify(value)) as T;
+}
+
+/**
  * High-level local-first repository. Every feature reads and writes here first;
  * Supabase is only contacted by the sync service.
  */
@@ -83,7 +92,7 @@ export class LocalStore {
     if (entries.length === 0) return;
     await withTransaction([STORE_ENTRIES], 'readwrite', async (transaction) => {
       const store = transaction.objectStore(STORE_ENTRIES);
-      await Promise.all(entries.map((entry) => requestToPromise(store.put(entry))));
+      await Promise.all(entries.map((entry) => requestToPromise(store.put(toPlainClone(entry)))));
     });
   }
 
@@ -95,7 +104,9 @@ export class LocalStore {
   }
 
   async putPreferences(preferences: Preferences): Promise<void> {
-    await withStore(STORE_PREFERENCES, 'readwrite', (store) => store.put(preferences));
+    await withStore(STORE_PREFERENCES, 'readwrite', (store) =>
+      store.put(toPlainClone(preferences)),
+    );
   }
 
   /** Returns persisted preferences, creating and persisting defaults on first launch. */
